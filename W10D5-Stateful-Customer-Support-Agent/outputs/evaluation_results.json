@@ -1,0 +1,46 @@
+{
+    "evaluation_mode": "deterministic_offline",
+    "ragas_dataset_prepared": true,
+    "ragas_metric_scores_generated": false,
+    "ragas_note": "Ragas Faithfulness and AnswerRelevancy require an evaluator LLM and embeddings. No external evaluator was used.",
+    "category_accuracy": 1.0,
+    "context_grounding_rate": 1.0,
+    "results": [
+        {
+            "question": "I need a refund for my order",
+            "expected_category": "refunds",
+            "predicted_category": "refunds",
+            "category_match": true,
+            "context_grounded": true,
+            "ticket_id": "TKT-F2BBA5F0",
+            "response": "Thank you for contacting customer support. Refund requests can be submitted from the Orders section. Approved refunds are returned to the original payment method.\\n Please let us know if you need any further assistance."
+        },
+        {
+            "question": "My payment transaction failed",
+            "expected_category": "payments",
+            "predicted_category": "payments",
+            "category_match": true,
+            "context_grounded": true,
+            "ticket_id": "TKT-0A0BBD78",
+            "response": "Thank you for contacting customer support. For payment issues, customers should verify the transaction status with their bank and retain the transaction reference.\\n Please let us know if you need any further assistance."
+        },
+        {
+            "question": "How can I reset my password?",
+            "expected_category": "accounts",
+            "predicted_category": "accounts",
+            "category_match": true,
+            "context_grounded": true,
+            "ticket_id": "TKT-F5280040",
+            "response": "Thank you for contacting customer support. Customers can reset their password using the Forgot Password option on the sign-in page.\\n Please let us know if you need any further assistance."
+        },
+        {
+            "question": "Where can I track my order?",
+            "expected_category": "orders",
+            "predicted_category": "orders",
+            "category_match": true,
+            "context_grounded": true,
+            "ticket_id": "TKT-6C31D418",
+            "response": "Thank you for contacting customer support. Customers can check order status using their order ID in the Orders section of their account.\\n Please let us know if you need any further assistance."
+        }
+    ]
+}
