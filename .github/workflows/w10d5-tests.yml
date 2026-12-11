@@ -1,0 +1,30 @@
+﻿name: W10D5 Customer Support Agent Tests
+
+on:
+  push:
+    paths:
+      - "W10D5-Stateful-Customer-Support-Agent/**"
+      - ".github/workflows/w10d5-tests.yml"
+  pull_request:
+    paths:
+      - "W10D5-Stateful-Customer-Support-Agent/**"
+      - ".github/workflows/w10d5-tests.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: python -m pip install -r W10D5-Stateful-Customer-Support-Agent/requirements.txt
+
+      - name: Run W10D5 tests
+        run: python -m pytest W10D5-Stateful-Customer-Support-Agent/tests/test_support_agent.py -v
