@@ -1,0 +1,8 @@
+{
+  "questions_evaluated": 10,
+  "pdf_chunks_indexed": 10,
+  "mean_non_llm_context_recall": 1.0,
+  "mean_non_llm_context_precision": 0.93333333324,
+  "expected_source_recall_at_3": 1.0,
+  "evaluation_type": "Ragas non-LLM context metrics"
+}
