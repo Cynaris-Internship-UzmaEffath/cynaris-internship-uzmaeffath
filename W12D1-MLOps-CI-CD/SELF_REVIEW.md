@@ -1,0 +1,21 @@
+﻿# W12D1 Self-Review Checklist
+
+- [ ] Separate W12D1 project folder created.
+- [ ] ML prediction API implemented.
+- [ ] Model training script implemented.
+- [ ] Model artifact generated successfully.
+- [ ] Health endpoint verified.
+- [ ] Prediction endpoint verified.
+- [ ] Input validation tested.
+- [ ] Ruff lint checks passed.
+- [ ] Pytest suite passed.
+- [ ] Dockerfile created.
+- [ ] Docker image build verified locally or through GitHub Actions.
+- [ ] GitHub Actions workflow created.
+- [ ] Registry publishing configured.
+- [ ] Monitoring strategy documented.
+- [ ] Evidence captured.
+- [ ] Two descriptive commits created.
+- [ ] Changes pushed to feature branch.
+- [ ] CIA review completed.
+- [ ] Pull request raised.
