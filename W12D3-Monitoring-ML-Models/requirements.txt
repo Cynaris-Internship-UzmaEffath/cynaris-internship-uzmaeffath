@@ -1,0 +1,5 @@
+﻿# W12D3 - Production ML Model Monitoring
+
+numpy
+scikit-learn==1.9.1
+joblib==1.5.3

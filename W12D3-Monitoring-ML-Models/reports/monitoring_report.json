@@ -1,0 +1,36 @@
+{
+    "monitor": "W12D3 Production ML Monitoring",
+    "samples_monitored": 100,
+    "feature_drift": {
+        "sepal length (cm)": {
+            "psi": 0.0849,
+            "status": "stable"
+        },
+        "sepal width (cm)": {
+            "psi": 0.0802,
+            "status": "stable"
+        },
+        "petal length (cm)": {
+            "psi": 3.1515,
+            "status": "high_drift"
+        },
+        "petal width (cm)": {
+            "psi": 3.7415,
+            "status": "high_drift"
+        }
+    },
+    "prediction_distribution": {
+        "total_predictions": 100,
+        "class_distribution": {
+            "setosa": 25,
+            "versicolor": 7,
+            "virginica": 68
+        }
+    },
+    "alerts": [
+        "High feature drift detected: petal length (cm)",
+        "High feature drift detected: petal width (cm)"
+    ],
+    "model_performance": "Not evaluated: ground-truth labels unavailable",
+    "overall_status": "ALERT"
+}
