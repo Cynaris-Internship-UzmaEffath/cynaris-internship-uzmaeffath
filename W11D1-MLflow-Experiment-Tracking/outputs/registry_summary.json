@@ -1,0 +1,9 @@
+{
+    "registered_model_name": "W11D1_Iris_RandomForest_Classifier",
+    "version": "1",
+    "alias": "champion",
+    "run_id": "189e46c71cee481388151a871f57ac89",
+    "source_model_uri": "models:/m-6973c6d22fc94569a449f613defee128",
+    "accuracy": 0.9666666666666667,
+    "status": "READY"
+}

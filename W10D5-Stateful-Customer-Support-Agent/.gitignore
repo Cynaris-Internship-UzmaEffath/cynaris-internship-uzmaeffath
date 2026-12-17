@@ -1,0 +1,6 @@
+﻿.crewai/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+data/*.sqlite
+data/*.db

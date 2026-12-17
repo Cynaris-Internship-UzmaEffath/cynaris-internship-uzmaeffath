@@ -1,0 +1,44 @@
+﻿name: W12D3 ML Monitoring CI
+
+on:
+  push:
+    branches:
+      - feat/aiml-W12-UzmaEffath
+    paths:
+      - "W12D3-Monitoring-ML-Models/**"
+      - ".github/workflows/w12d3-monitoring.yml"
+  pull_request:
+    paths:
+      - "W12D3-Monitoring-ML-Models/**"
+      - ".github/workflows/w12d3-monitoring.yml"
+
+jobs:
+  test-monitoring:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: W12D3-Monitoring-ML-Models
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: W12D3-Monitoring-ML-Models/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install pytest ruff
+
+      - name: Lint
+        run: ruff check monitoring tests --ignore E402
+
+      - name: Run monitoring tests
+        run: python -m pytest tests -v
